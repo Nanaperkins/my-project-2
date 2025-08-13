@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ABOUT</title>
+<link href="style.css" rel="stylesheet" type="text/css"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<link href="favicon.ico" rel="icon"/><link href="apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/><meta content="About Hashira Web Design. Crafting simple, fast websites with care." name="description"/></head>
+<body>
+<header class="site-header">
+<div class="logo">
+<span class="p-symbol">HWB</span>HASHIRA WEB DESIGN
+      </div>
+<nav>
+<ul class="nav-links">
+<li><a href="index.html">HOME</a></li>
+<li><a href="about.html">ABOUT</a></li>
+<li><a href="services.html">SERVICES</a></li>
+<li><a href="contact.html">CONTACT</a></li>
+</ul>
+</nav>
+</header>
+<section class="about">
+<div class="about-content">
+<h1 id="title">ABOUT HWB</h1>
+<script>
+          const title = document.getElementById("title");
+          // Split the text into words
+          const words = title.textContent.split(" "); // Split by space
+
+          // Reconstruct the HTML, wrapping each word in a span
+          title.innerHTML = words
+            .map((word) => `<span class="word">${word}</span>`) // Use a new class, e.g., 'word'
+            .join(" "); // Join them back with a space in between
+
+          // Now, select the word elements
+          const wordElements = document.querySelectorAll(".word");
+          wordElements.forEach((word) => {
+            word.addEventListener("mouseover", () => {
+              word.classList.add("animate");
+            });
+            word.addEventListener("mouseout", () => {
+              word.classList.remove("animate");
+            });
+          });
+        </script>
+</div>
+</section>
+<section>
+<div class="about-description">
+<p>
+          Hashira Web Design is dedicated to providing top-notch web design
+          services. Our team of experts is committed to delivering creative and
+          responsive websites that meet the unique needs of our clients.
+        </p>
+<p>
+          With a focus on quality and customer satisfaction, we strive to create
+          digital experiences that not only look great but also perform
+          exceptionally well.
+        </p>
+</div>
+<div class="about-team">
+<h2>Meet Our Team</h2>
+<div class="team-member">
+<h3>Perkins</h3>
+<p>web Developer</p>
+</div>
+<div class="team-member">
+<h3>Jane Smith</h3>
+<p>Web Developer</p>
+</div>
+<div class="team-member">
+<h3>Mike</h3>
+<p>Web Developer</p>
+</div>
+</div>
+<div class="about-contact">
+<h2>Contact Us</h2>
+<p>
+          If you have any questions or would like to work with us, please reach
+          out!
+        </p>
+<a class="btn-button" href="contact.html">Get in Touch</a>
+</div>
+</section>
+<footer class="site-footer">
+<p>© 2023 Hashira Web Design. All rights reserved.</p>
+</footer>
+<script defer="True" src="main.js"></script>
+</body>
+</html>
